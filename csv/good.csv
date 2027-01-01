@@ -1,0 +1,22 @@
+id,name,city,note
+1,item 1,town 1,plain note 1
+2,item 2,town 2,plain note 2
+3,"item, three",town 3,"quoted, with comma"
+4,item 4,town 4,plain note 4
+5,item 5,town 0,"first line
+second line"
+6,item 6,town 1,plain note 6
+7,item 7,town 2,plain note 7
+8,item 8,town 3,plain note 8
+9,item 9,town 4,plain note 9
+10,item 10,town 0,plain note 10
+11,item 11,town 1,plain note 11
+12,item 12,town 2,plain note 12
+13,item 13,town 3,plain note 13
+14,item 14,town 4,plain note 14
+15,item 15,town 0,plain note 15
+16,item 16,town 1,plain note 16
+17,item 17,town 2,plain note 17
+18,item 18,town 3,plain note 18
+19,item 19,town 4,plain note 19
+20,item 20,town 0,plain note 20
