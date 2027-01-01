@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Point A",
+        "marker-color": "#ff0000",
+        "kind": "sample"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          50.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Line B",
+        "stroke": "#00aa00",
+        "stroke-width": 4
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8,
+            49
+          ],
+          [
+            9,
+            50
+          ],
+          [
+            11,
+            49.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Polygon C",
+        "fill": "#0000ff",
+        "fill-opacity": 0.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12,
+              49
+            ],
+            [
+              14,
+              49
+            ],
+            [
+              14,
+              51
+            ],
+            [
+              12,
+              51
+            ],
+            [
+              12,
+              49
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

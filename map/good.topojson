@@ -1,0 +1,50 @@
+{
+  "type": "Topology",
+  "transform": {
+    "scale": [
+      0.001,
+      0.001
+    ],
+    "translate": [
+      8,
+      49
+    ]
+  },
+  "objects": {
+    "area": {
+      "type": "Polygon",
+      "arcs": [
+        [
+          0
+        ]
+      ],
+      "properties": {
+        "name": "Topo area"
+      }
+    }
+  },
+  "arcs": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        3000,
+        0
+      ],
+      [
+        0,
+        2000
+      ],
+      [
+        -3000,
+        0
+      ],
+      [
+        0,
+        -2000
+      ]
+    ]
+  ]
+}
